@@ -1,0 +1,5 @@
+Ideas:
+- Improve sequence validation
+- Add basic scoring metrics
+- Explore simple primer-like patterns
+- Optimize performance for larger inputs
